@@ -1,0 +1,9 @@
+# Catalogue des logiciels de Nova OS
+# nom|catégorie|taille|description|paquet (le chemin est relatif à ce fichier)
+pendu|Jeux|34 Ko|Le jeu du pendu, en français|paquets/pendu.npq
+morpion|Jeux|30 Ko|Le morpion contre l'ordinateur (imbattable !)|paquets/morpion.npq
+jeu2048|Jeux|30 Ko|Le célèbre 2048 : fais glisser les tuiles avec z, q, s, d|paquets/jeu2048.npq
+motdepasse|Outils|30 Ko|Fabrique des mots de passe solides au hasard|paquets/motdepasse.npq
+convertir|Outils|38 Ko|Convertit températures, distances, poids et vitesses|paquets/convertir.npq
+minuteur|Outils|30 Ko|Compte à rebours : minuteur 90|paquets/minuteur.npq
+jq|Linux|1.8 Mo|Le vrai jq d'Ubuntu, pour lire et calculer du JSON (avec 3 bibliothèques)|paquets/jq.npq
